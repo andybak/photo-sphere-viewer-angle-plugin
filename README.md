@@ -7,7 +7,15 @@ camera, and adds a slider to correct it. Images with panorama metadata are left 
 npm install --allow-git=all github:andybak/photo-sphere-viewer-angle-plugin
 ```
 
-It is not on npm yet. npm 12 only installs packages from GitHub with `--allow-git`; older versions don't need it.
+It is not on npm yet. npm 12 only installs packages from GitHub with `--allow-git`.
+
+pnpm 12 needs permission to build it. Add the exact commit to `pnpm-workspace.yaml` (the error message of
+`pnpm add github:andybak/photo-sphere-viewer-angle-plugin` shows the line to copy), and change it when you update:
+
+```yaml
+allowBuilds:
+  'photo-sphere-viewer-angle-plugin@https://codeload.github.com/andybak/photo-sphere-viewer-angle-plugin/tar.gz/<commit>': true
+```
 
 ```ts
 import { Viewer } from '@photo-sphere-viewer/core';
