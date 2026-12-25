@@ -4,8 +4,10 @@ Shows panoramas that don't say how much of the sphere they cover. It works out t
 camera, and adds a slider to correct it. Images with panorama metadata are left alone.
 
 ```sh
-npm install github:andybak/photo-sphere-viewer-angle-plugin
+npm install --allow-git=all github:andybak/photo-sphere-viewer-angle-plugin
 ```
+
+It is not on npm yet. npm 12 only installs packages from GitHub with `--allow-git`; older versions don't need it.
 
 ```ts
 import { Viewer } from '@photo-sphere-viewer/core';
